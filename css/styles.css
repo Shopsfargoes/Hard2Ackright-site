@@ -1031,3 +1031,149 @@ body {
     width: 28px;
   }
 }
+
+
+/* ---------- TESTIMONIALS ---------- */
+
+.testimonials {
+  position: relative;
+  z-index: 5;
+  background: #000000;
+  padding: 7rem 2rem 8rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  /* Full-bleed black background, same trick as Specs/FAQ */
+  box-shadow: 0 0 0 100vmax #000000;
+  clip-path: inset(0 -100vmax);
+}
+
+.testimonials__eyebrow {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #EC6833;
+  margin-bottom: 1rem;
+}
+
+.testimonials__heading {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.05;
+  color: #ffffff;
+  margin-bottom: 4rem;
+  max-width: 700px;
+}
+
+.testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  background: #121212;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 20px;
+  padding: 2.25rem 2rem;
+
+  /* Same reveal behaviour as .spec-card: JS adds .is-visible */
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.testimonial-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.testimonial-card__stars {
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+  color: #EC6833;
+  margin-bottom: 1.25rem;
+}
+
+.testimonial-card__headline {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 2.5vw, 1.9rem);
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+
+.testimonial-card__body {
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #cfcfcf;
+  margin-bottom: 2rem;
+}
+
+.testimonial-card__author {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: auto; /* pins author to the bottom so both cards line up */
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.testimonial-card__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #EC6833;
+  color: #ffffff;
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.testimonial-card__name {
+  font-family: "Barlow Condensed", sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #ffffff;
+  margin: 0;
+}
+
+.testimonial-card__meta {
+  font-family: "Open Sans", sans-serif;
+  font-size: 13px;
+  color: #5A5A5A;
+  margin: 0.15rem 0 0;
+}
+
+@media (max-width: 800px) {
+  .testimonials {
+    padding: 5rem 1.5rem 5.5rem;
+  }
+
+  .testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .testimonials {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .testimonial-card {
+    padding: 1.75rem 1.5rem;
+  }
+}
