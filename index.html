@@ -69,18 +69,11 @@
       <!-- Poster/placeholder gradient — visible until real video exists -->
       <div class="hero-pin__poster"></div>
 
-      <video
-        class="hero-pin__video"
-        id="heroVideo"
-        autoplay
-        muted
-        loop
-        playsinline
-        poster="assets/img/hero-fallback.jpg"
-      >
-        <source src="assets/video/hero-loop.webm" type="video/webm">
+      <video class="hero-pin__video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/videos/hero-poster.jpg" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" tabindex="-1" aria-hidden="true">
         <source src="assets/video/hero-4k-dark.mp4" type="video/mp4">
+        <source src="assets/video/hero-4k-dark.webm" type="video/webm">
       </video>
+
 
       <div class="hero-pin__veil"></div>
 
@@ -226,7 +219,10 @@
 
         <div class="drills__detail is-active" data-drill-detail="1">
           <div class="drills__media">
-            <img src="assets/img/261103.jpg" alt="Ball handling warm-up with the HARD2ACKRIGHT ball">
+            <video autoplay loop muted playsinline>
+              <source src="assets/video/lv_0_20261201192926.mp4" type="video/mp4">
+              Ball handling warm-up with the HARD2ACKRIGHT ball
+            </video>
           </div>
           <h3 class="drills__detail-title">Ball handling Warm-up</h3>
           <p class="drills__detail-body">Run the standard weave up and down the floor, but swap in HARD2ACKRIGHT for the passes. The added weight forces cleaner mechanics — you'll feel exactly where your passing form breaks down under load.</p>
@@ -234,7 +230,10 @@
       
         <div class="drills__detail" data-drill-detail="2">
           <div class="drills__media">
-            <img src="assets/img/image.jpg" alt="Two-ball dribbling with the HARD2ACKRIGHT ball" loading="lazy">
+            <video autoplay loop muted playsinline>
+              <source src="assets/video/lv_0_20261201192926.mp4" type="video/mp4">
+              Ball handling warm-up with the HARD2ACKRIGHT ball
+            </video>
           </div>
           <h3 class="drills__detail-title">Two-Ball Dribbling</h3>
           <p class="drills__detail-body">Pair HARD2ACKRIGHT with a regular ball and dribble simultaneously. The contrast in weight and bounce sharpens control in both hands and builds a feel for handling anything that comes off a defender's hands.</p>
@@ -242,7 +241,10 @@
       
         <div class="drills__detail" data-drill-detail="3">
           <div class="drills__media">
-            <img src="assets/img/alexacker.jpg" alt="Wall passes with the HARD2ACKRIGHT ball" loading="lazy">
+            <video autoplay loop muted playsinline>
+              <source src="assets/video/lv_0_20261201192926.mp4" type="video/mp4">
+              Ball handling warm-up with the HARD2ACKRIGHT ball
+            </video>
           </div>
           <h3 class="drills__detail-title">Wall Passes</h3>
           <p class="drills__detail-body">Rapid-fire chest and bounce passes against a wall. The resistance builds passing strength fast, and the quick reset between reps trains your hands to recover under fatigue.</p>
