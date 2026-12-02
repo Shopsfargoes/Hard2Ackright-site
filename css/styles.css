@@ -174,7 +174,7 @@ body {
 
 .hero-pin {
   position: relative;
-  height: 600px;
+  height: 800px;
 }
 
 .hero-pin__sticky {
@@ -203,7 +203,7 @@ body {
   inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: fill;
   z-index: 1;
 }
 
