@@ -66,21 +66,14 @@
   <section class="hero-pin">
     <div class="hero-pin__sticky">
 
-      <!-- Poster/placeholder gradient, visible until the video loads -->
+      <!-- Poster/placeholder gradient — visible until real video exists -->
       <div class="hero-pin__poster"></div>
 
-      <!-- YouTube background video -->
-      <div class="hero-pin__video" style="position:absolute; inset:0; overflow:hidden; pointer-events:none;">
-        <iframe
-  id="heroVideo"
-  src="https://www.youtube-nocookie.com/embed/1qFdcNTb7Vw?autoplay=1&mute=1&loop=1&playlist=1qFdcNTb7Vw&controls=0&disablekb=1&fs=0&playsinline=1&rel=0"
-  title="Background video"
-  allow="autoplay; encrypted-media"
-  referrerpolicy="strict-origin-when-cross-origin"
-  tabindex="-1"
-  aria-hidden="true"
-  style="position:absolute; top:50%; left:50%; width:133.34vw; height:75vw; min-width:177.78vh; min-height:100vh; transform:translate(-50%,-50%); border:0;"></iframe>
-      </div>
+      <video class="hero-pin__video" id="heroVideo" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/videos/hero-poster.jpg" disablepictureinpicture disableremoteplayback controlslist="nodownload nofullscreen noremoteplayback" tabindex="-1" aria-hidden="true">
+        <source src="assets/video/VID_20261202_134557.mp4" type="video/mp4">
+        <source src="assets/video/VID_20261202_134557.mp4" type="video/webm">
+      </video>
+
 
       <div class="hero-pin__veil"></div>
 
@@ -92,12 +85,13 @@
 
         <div class="hero__buybox">
           <p class="hero__price">From €60</p>
-          <a href="https://ackrighthands.com/products/hard2ackright-1-5lb-weighted-basketball-training-ball" class="hero__cta">Pre-Order Now!</a>
+          <a href="https://ackrighthands.com/products/hard2ackright-1-5lb-weighted-basketball-training-ball" class="hero__cta">Pre-Order Now !</a>
         </div>
       </div>
 
     </div>
   </section>
+
 
   <!-- Highlights -->
   <section id="highlights" class="highlights">
